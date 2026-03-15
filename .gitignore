@@ -1,0 +1,33 @@
+# Python 虚拟环境
+venv/
+env/
+ENV/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 日志文件
+logs/
+*.log
+
+# 环境变量
+.env
+.env.local
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+
+# 打包文件
+dist/
+build/
+*.egg-info/
+
+# 系统文件
+.DS_Store
+Thumbs.db
